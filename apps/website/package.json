@@ -36,6 +36,6 @@
 		"@astrojs/sitemap": "^3.7.4",
 		"@types/react": "^19.3.3",
 		"@types/react-dom": "^19.3.0",
-		"wrangler": "^4.168.0"
+		"wrangler": "^4.171.0"
 	}
 }
