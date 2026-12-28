@@ -10,7 +10,7 @@
 	},
 	"dependencies": {
 		"@tailwindcss/vite": "^4.3.5",
-		"animejs": "^4.5.0",
+		"animejs": "^5.1.0",
 		"astro": "^7.3.3",
 		"astro-layoutgrid": "*",
 		"canvas-confetti": "^1.9.4",
